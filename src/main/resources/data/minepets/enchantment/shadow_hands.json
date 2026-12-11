@@ -1,0 +1,39 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.shadow_hands"
+  },
+  "exclusive_set": [
+    "minepets:chain_lightning",
+    "minepets:magnetic",
+    "minepets:bubbling",
+    "minepets:blazing_protection"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "damage": {
+        "type": "minecraft:clamped",
+        "value": {
+          "type": "minecraft:linear",
+          "base": 1,
+          "per_level_above_first": 1
+        },
+        "min": 2,
+        "max": 4
+      },
+      "punch_cooldown_ticks": 5
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 4,
+  "min_cost": {
+    "base": 8,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

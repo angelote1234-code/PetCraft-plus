@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "minepets:bubbling",
+      "required": false
+    },
+    {
+      "id": "minepets:vampire",
+      "required": false
+    },
+    {
+      "id": "minepets:blazing_protection",
+      "required": false
+    },
+    {
+      "id": "minepets:ore_scenting",
+      "required": false
+    }
+  ]
+}

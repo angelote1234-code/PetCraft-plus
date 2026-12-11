@@ -1,0 +1,112 @@
+{
+  "values": [
+    {
+      "id": "minepets:amphibious",
+      "required": false
+    },
+    {
+      "id": "minepets:healing_aura",
+      "required": false
+    },
+    {
+      "id": "minepets:chain_lightning",
+      "required": false
+    },
+    {
+      "id": "minepets:linked_inventory",
+      "required": false
+    },
+    {
+      "id": "minepets:health_boost",
+      "required": false
+    },
+    {
+      "id": "minepets:immunity_frame",
+      "required": false
+    },
+    {
+      "id": "minepets:deflection",
+      "required": false
+    },
+    {
+      "id": "minepets:fireproof",
+      "required": false
+    },
+    {
+      "id": "minepets:immaturity_curse",
+      "required": false
+    },
+    {
+      "id": "minepets:defusal",
+      "required": false
+    },
+    {
+      "id": "minepets:total_recall",
+      "required": false
+    },
+    {
+      "id": "minepets:speedster",
+      "required": false
+    },
+    {
+      "id": "minepets:health_siphon",
+      "required": false
+    },
+    {
+      "id": "minepets:psychic_wall",
+      "required": false
+    },
+    {
+      "id": "minepets:herding",
+      "required": false
+    },
+    {
+      "id": "minepets:magnetic",
+      "required": false
+    },
+    {
+      "id": "minepets:infamy_curse",
+      "required": false
+    },
+    {
+      "id": "minepets:gluttonous",
+      "required": false
+    },
+    {
+      "id": "minepets:intimidation",
+      "required": false
+    },
+    {
+      "id": "minepets:poison_resistance",
+      "required": false
+    },
+    {
+      "id": "minepets:frost_fang",
+      "required": false
+    },
+    {
+      "id": "minepets:warping_bite",
+      "required": false
+    },
+    {
+      "id": "minepets:shadow_hands",
+      "required": false
+    },
+    {
+      "id": "minepets:tethered_teleport",
+      "required": false
+    },
+    {
+      "id": "minepets:rejuvenation",
+      "required": false
+    },
+    {
+      "id": "minepets:blight_curse",
+      "required": false
+    },
+    {
+      "id": "minepets:void_cloud",
+      "required": false
+    }
+  ]
+}

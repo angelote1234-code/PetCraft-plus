@@ -1,0 +1,102 @@
+{
+  "collar_tag": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:item.armor.equip_iron",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.collar_tag"
+  },
+  "magnet_loop": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.magnet_loop"
+  },
+  "chain_lightning": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.lightning_bolt.impact",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.chain_lightning"
+  },
+  "giant_bubble_inflate": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.bubble_column.upwards_ambient",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.giant_bubble_inflate"
+  },
+  "giant_bubble_pop": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.bubble_column.bubble_pop",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.giant_bubble_pop"
+  },
+  "pet_bed_use": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.wool.place",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.pet_bed_use"
+  },
+  "drum": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.note_block.basedrum",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.drum"
+  },
+  "psychic_wall": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.psychic_wall"
+  },
+  "psychic_wall_deflect": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:item.shield.block",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.psychic_wall_deflect"
+  },
+  "blazing_protection": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "minecraft:entity.blaze.hurt",
+        "type": "event"
+      }
+    ],
+    "subtitle": "minepets.sound.subtitle.blazing_protection"
+  }
+}

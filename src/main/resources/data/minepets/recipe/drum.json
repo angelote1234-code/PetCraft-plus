@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:barrel",
+    "minecraft:leather",
+    "minecraft:leather"
+  ],
+  "result": {
+    "id": "minepets:drum",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "parent": "block/cube_bottom_top",
+    "textures": {
+        "side": "minepets:block/drum_side",
+        "bottom": "minepets:block/drum_bottom",
+        "top": "minepets:block/drum_follow"
+    }
+}

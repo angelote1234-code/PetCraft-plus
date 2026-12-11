@@ -1,0 +1,27 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.warping_bite"
+  },
+  "exclusive_set": [
+    "minepets:frost_fang",
+    "minepets:bubbling"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "teleport_range": 16
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 7,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

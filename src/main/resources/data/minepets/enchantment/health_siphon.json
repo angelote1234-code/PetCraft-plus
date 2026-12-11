@@ -1,0 +1,29 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.health_siphon"
+  },
+  "exclusive_set": [
+    "minepets:health_boost",
+    "minepets:vampire",
+    "minepets:gluttonous",
+    "minepets:healing_aura"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "range": 100
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

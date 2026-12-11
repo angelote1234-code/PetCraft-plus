@@ -1,0 +1,42 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.psychic_wall"
+  },
+  "exclusive_set": [
+    "minepets:magnetic",
+    "minepets:deflection",
+    "minepets:herding"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "width": {
+        "type": "minecraft:linear",
+        "base": 2,
+        "per_level_above_first": 1
+      },
+      "lifespan_ticks": {
+        "type": "minecraft:linear",
+        "base": 100,
+        "per_level_above_first": 100
+      },
+      "cooldown_ticks": {
+        "type": "minecraft:linear",
+        "base": 240,
+        "per_level_above_first": 200
+      }
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 9,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

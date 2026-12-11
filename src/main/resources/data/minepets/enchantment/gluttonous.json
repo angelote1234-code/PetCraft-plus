@@ -1,0 +1,27 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.gluttonous"
+  },
+  "exclusive_set": [
+    "minepets:vampire",
+    "minepets:health_siphon"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "food_heal_multiplier": 1.5
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 4,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

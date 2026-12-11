@@ -1,0 +1,33 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.chain_lightning"
+  },
+  "exclusive_set": [
+    "minepets:frost_fang",
+    "minepets:bubbling",
+    "minepets:magnetic",
+    "minepets:shadow_hands"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "chains": {
+        "type": "minecraft:linear",
+        "base": 6,
+        "per_level_above_first": 3
+      }
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 2,
+  "min_cost": {
+    "base": 8,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

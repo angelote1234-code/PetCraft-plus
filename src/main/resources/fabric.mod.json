@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "minepets",
+  "version": "1.0.0-beta.9",
+  "name": "PetCraft",
+  "description": "Vanilla+ pets and mounts. Modified GPL-3.0-only fork of Redomesticate 2.2.1 / Domestication Innovation.",
+  "accessWidener": "minepets.accesswidener",
+  "authors": [
+    "PetCraft contributors",
+    "Evan (Redomesticate)",
+    "AlexModGuy (Domestication Innovation)"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "minepets.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.evandev.redomesticate.fabric.Redomesticate",
+      "com.minepets.Main"
+    ],
+    "client": [
+      "com.evandev.redomesticate.fabric.client.RedomesticateFabricClient",
+      "com.minepets.client.CompanionsClient"
+    ],
+    "modmenu": [
+      "com.evandev.redomesticate.fabric.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "minepets.base.mixins.json",
+    "minepets.base.fabric.mixins.json",
+    "minepets.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "contributors": [
+    "Kobber (Wayward Lantern model/textures)"
+  ],
+  "breaks": {
+    "redomesticate": "*",
+    "minecompanions": "*"
+  }
+}

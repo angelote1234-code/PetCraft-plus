@@ -1,0 +1,43 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.17.21' }
+version = '1.0.0-beta.9'
+group = 'com.minepets'
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+    maven { url = 'https://maven.terraformersmc.com/releases/' }
+    maven { url = 'https://maven.shedaniel.me/' }
+    maven { url = 'https://api.modrinth.com/maven' }
+}
+loom { accessWidenerPath = file('src/main/resources/minepets.accesswidener') }
+base { archivesName = 'PetCraft' }
+
+dependencies {
+ minecraft 'com.mojang:minecraft:26.3'
+ implementation 'net.fabricmc:fabric-loader:0.20.1'
+ implementation 'net.fabricmc.fabric-api:fabric-api:0.168.0+26.3'
+ // Optional upstream integrations: compile-time only; not required to run the mod.
+ compileOnly 'com.terraformersmc:modmenu:21.0.0-alpha.1'
+ compileOnly 'maven.modrinth:jade:26.3.5+fabric'
+ compileOnly 'maven.modrinth:cloth-config:26.3.159+fabric'
+
+}
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+
+tasks.withType(JavaCompile).configureEach { options.release = 25; options.encoding = 'UTF-8' }
+tasks.register('checkRules', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.minepets.RulesTest'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }
+}
+tasks.named('check') { dependsOn 'checkRules' }
+
+// RulesTest is a standalone Java main, not a JUnit test.
+// Keep the real rule checks in both gradle test and gradle build.
+tasks.named('test') {
+    dependsOn 'checkRules'
+    enabled = false
+}
+
+java { withSourcesJar() }
+tasks.named("jar") { from("LICENSE"); from("NOTICE.md"); from("ASSET-NOTICE.md") }

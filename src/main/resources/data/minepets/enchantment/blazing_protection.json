@@ -1,0 +1,36 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.blazing_protection"
+  },
+  "exclusive_set": [
+    "minepets:immunity_frame",
+    "minepets:deflection",
+    "minepets:amphibious",
+    "minepets:frost_fang",
+    "minepets:shadow_hands"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "max_charges": {
+        "type": "minecraft:linear",
+        "base": 2,
+        "per_level_above_first": 2
+      },
+      "recharge_ticks": 200,
+      "hit_cooldown_ticks": 600
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 4,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

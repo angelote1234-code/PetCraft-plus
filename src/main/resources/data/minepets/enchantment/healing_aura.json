@@ -1,0 +1,36 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.healing_aura"
+  },
+  "exclusive_set": [
+    "minepets:vampire",
+    "minepets:health_siphon",
+    "minepets:rejuvenation"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "radius": 4,
+      "aura_ticks": 200,
+      "cooldown_ticks": 600,
+      "regeneration_ticks": 100,
+      "regeneration_amplifier": {
+        "type": "minecraft:linear",
+        "base": 0,
+        "per_level_above_first": 1
+      }
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 2,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

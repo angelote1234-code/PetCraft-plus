@@ -1,0 +1,33 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.bubbling"
+  },
+  "exclusive_set": [
+    "minepets:chain_lightning",
+    "minepets:frost_fang",
+    "minepets:shadow_hands",
+    "minepets:warping_bite"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "bubble_ticks": {
+        "type": "minecraft:linear",
+        "base": 80,
+        "per_level_above_first": 40
+      }
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 2,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}

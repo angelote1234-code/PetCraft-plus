@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "minepets:blight_curse",
+      "required": false
+    },
+    {
+      "id": "minepets:blight_curse",
+      "required": false
+    },
+    {
+      "id": "minepets:infamy_curse",
+      "required": false
+    },
+    {
+      "id": "minepets:immaturity_curse",
+      "required": false
+    },
+    {
+      "id": "minepets:undead_curse",
+      "required": false
+    }
+  ]
+}

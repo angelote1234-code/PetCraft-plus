@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "minepets:block/pet_bed_pink",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "minepets:block/pet_bed_pink"
+    },
+    "facing=south": {
+      "model": "minepets:block/pet_bed_pink",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "minepets:block/pet_bed_pink",
+      "y": 270
+    }
+  }
+}

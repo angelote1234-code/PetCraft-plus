@@ -1,0 +1,36 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minepets.intimidation"
+  },
+  "exclusive_set": [
+    "minepets:magnetic",
+    "minepets:warping_bite"
+  ],
+  "effects": {
+    "minepets:pet_values": {
+      "radius": {
+        "type": "minecraft:linear",
+        "base": 10,
+        "per_level_above_first": 10
+      },
+      "flee_distance": {
+        "type": "minecraft:linear",
+        "base": 11,
+        "per_level_above_first": 11
+      }
+    }
+  },
+  "max_cost": {
+    "base": 25,
+    "per_level_above_first": 7
+  },
+  "max_level": 2,
+  "min_cost": {
+    "base": 8,
+    "per_level_above_first": 7
+  },
+  "slots": [],
+  "supported_items": "#minepets:collar_tag_key",
+  "weight": 5
+}
